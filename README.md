@@ -38,5 +38,5 @@ Seeking an entry-level opportunity as a Cyber Security Analyst, SOC Analyst, Lin
 
 ## Connect with Me
 
-* LinkedIn:  linkedin.com/in/janovamaria
+* LinkedIn: (linkedin.com/in/janovamaria-)
 * Email: [janovamaria2003@gmail.com](mailto:janovamaria2003@gmail.com)
