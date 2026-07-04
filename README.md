@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Janova Maria 👋
 
-<!--
-**Janovamaria/Janovamaria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am a BCA graduate with an Advanced Diploma in Cloud Computing & Cyber Security and a Professional Diploma in Cyber Security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am passionate about Linux Administration, System Administration, Networking, Cloud Computing, and Cyber Security. I enjoy learning new technologies and building hands-on practical skills through labs and projects.
+
+## Technical Skills
+
+* Linux
+* Windows Server
+* Active Directory
+* Computer Networking
+* VMware
+* Docker
+* Splunk
+* SIEM Fundamentals
+* Python
+* TCP/IP
+* DNS
+* DHCP
+* VirtualBox
+
+## Certifications
+
+* CompTIA A+ (220-1101)
+* CompTIA Network+(N10-009)
+* CCNA (200-301)
+* Microsoft Hybrid Administrator Associate (AZ-800 & AZ-801)
+* RHCSA I 124
+* RHCSA II 134
+* CompTIA CySA+ (CYSA+ CS003)
+
+## Career Objective
+
+Seeking an entry-level opportunity as a Cyber Security Analyst, SOC Analyst, Linux Administrator, System Administrator, NOC Engineer, or IT Support Engineer where I can apply my technical knowledge and continue learning.
+
+## Connect with Me
+
+* LinkedIn:  linkedin.com/in/janovamaria
+* Email: [janovamaria2003@gmail.com](mailto:janovamaria2003@gmail.com)
